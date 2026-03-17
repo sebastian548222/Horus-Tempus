@@ -1,0 +1,20 @@
+---
+import Logo from './Logo.astro';
+import Carrito from './Buttoncar.astro';
+---
+
+<header class="fixed top-0 w-full flex justify-around bg-black gap-6 font-semibold text-white text-2xl uppercase z-999">    
+    <div class="w-full flex h-full justify-center items-center  transition-all">
+        <nav class="w-full">
+            <ul class="w-full flex justify-center items-center gap-4 ">
+                <li class="flex bg-black-200 hover:scale-110 transition-all"><Logo /> </li>
+                <li class="hover:scale-105 hover:text-amber-400 transition-all">Inicio</li>
+                <li class="hover:scale-105 hover:text-amber-400 transition-all">Colecciones</li>
+                <li class="hover:scale-105 hover:text-amber-400 transition-all">Nosotros</li>
+                <li class="hover:scale-105 hover:text-amber-400 transition-all">Contacto</li>
+                <li class="hover:scale-105 hover:text-amber-400 transition-all"> <Carrito /> </li>
+            </ul>
+        </nav>
+        
+    </div>
+</header>

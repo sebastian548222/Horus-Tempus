@@ -1,3 +1,12 @@
+---
+import Bento from "../components/Bento.astro";
+import Categoria from "../components/Categoria.astro";
+import Header from "../components/Header.astro";
+import Main from "../components/Main.astro";
+import "../styles/global.css";
+---
+
+
 <!doctype html>
 <html lang="en">
 	<head>
@@ -6,10 +15,12 @@
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<link rel="icon" href="/favicon.ico" />
 		<meta name="generator" content={Astro.generator} />
-		<title>Astro Basics</title>
+		<title>Relojes de alta clase</title>
 	</head>
 	<body>
+		<Header />
 		<slot />
+		
 	</body>
 </html>
 

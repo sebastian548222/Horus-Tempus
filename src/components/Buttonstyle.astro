@@ -1,0 +1,10 @@
+---
+//@ts-nocheck
+const { class, rest } = Astro.props;
+---
+<div>
+    <button id="btnStyle" 
+        class="btnStyle flex justify-center items-center rounded-xl cursor-pointer hover:scale-110 hover:bg-amber-500 transition-all text-sm mb-4">
+        <slot />
+    </button>
+</div>
